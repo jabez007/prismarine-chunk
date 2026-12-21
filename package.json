@@ -43,6 +43,7 @@
     "typescript": "^5.0.4"
   },
   "dependencies": {
+    "minecraft-data": "git+https://github.com/jabez007/node-minecraft-data.git#a15663e136bdd1adb8f595f497ade53014196044",
     "prismarine-biome": "^1.2.0",
     "prismarine-block": "^1.14.1",
     "prismarine-nbt": "^2.2.1",
